@@ -45,7 +45,7 @@ class BankAccount:
 
 account = BankAccount(100)
 try:
-    take = int(input("Скільки зняти? "))
+    take = int(input("сколько зняти? "))
     account.withdraw(take)
 
 except ValueError as e:
